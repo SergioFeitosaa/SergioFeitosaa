@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Sérgio Feitosa — Java Backend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="82%" cy="22%" r="38%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow" cx="92%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#6DB33F" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#6DB33F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#6DB33F"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="260" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base background -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#amberGlow)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#greenGlow)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+    <!-- Left section: Identity -->
+    <circle cx="70" cy="52" r="4.5" fill="#22C55E"/>
+    <text x="84" y="56" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.6">JAVA BACKEND DEVELOPER</text>
+
+    <text x="64" y="110" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Sérgio Feitosa</text>
+
+    <text x="64" y="145" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">Java 21 · Spring Boot · REST APIs · DevOps</text>
+
+    <text x="64" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building reliable backend systems with business mindset and clean architecture.</text>
+
+    <!-- Tech pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="64" y="198" width="84" height="28" rx="6" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.45"/>
+      <text x="106" y="216" fill="#FBBF24" text-anchor="middle">Java 21</text>
+
+      <rect x="158" y="198" width="112" height="28" rx="6" fill="#6DB33F" fill-opacity="0.12" stroke="#6DB33F" stroke-opacity="0.45"/>
+      <text x="214" y="216" fill="#86EFAC" text-anchor="middle">Spring Boot</text>
+
+      <rect x="280" y="198" width="110" height="28" rx="6" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.45"/>
+      <text x="335" y="216" fill="#93C5FD" text-anchor="middle">PostgreSQL</text>
+
+      <rect x="400" y="198" width="134" height="28" rx="6" fill="#06B6D4" fill-opacity="0.12" stroke="#06B6D4" stroke-opacity="0.45"/>
+      <text x="467" y="216" fill="#67E8F9" text-anchor="middle">Docker &amp; CI/CD</text>
+
+      <rect x="544" y="198" width="102" height="28" rx="6" fill="#94A3B8" fill-opacity="0.10" stroke="#94A3B8" stroke-opacity="0.32"/>
+      <text x="595" y="216" fill="#CBD5E1" text-anchor="middle">Brazil</text>
+    </g>
+
+    <!-- Right section: Minimal Java 21 Code Card -->
+    <g>
+      <rect x="780" y="38" width="366" height="184" rx="12" fill="#090F1D" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.5"/>
+      <line x1="780" y1="68" x2="1146" y2="68" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Window controls -->
+      <circle cx="800" cy="53" r="4.5" fill="#EF4444" fill-opacity="0.8"/>
+      <circle cx="815" cy="53" r="4.5" fill="#F59E0B" fill-opacity="0.8"/>
+      <circle cx="830" cy="53" r="4.5" fill="#22C55E" fill-opacity="0.8"/>
+      <text x="1130" y="57" fill="#64748B" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">BackendDev.java</text>
+
+      <!-- Code body -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+        <text x="800" y="94">
+          <tspan fill="#C084FC">public record </tspan>
+          <tspan fill="#38BDF8">BackendDev</tspan>
+          <tspan fill="#CBD5E1">(</tspan>
+        </text>
+
+        <text x="816" y="118">
+          <tspan fill="#93C5FD">String </tspan>
+          <tspan fill="#E2E8F0">core,</tspan>
+        </text>
+        <text x="936" y="118" fill="#64748B">// Java 21 · Spring Boot</text>
+
+        <text x="816" y="140">
+          <tspan fill="#93C5FD">String </tspan>
+          <tspan fill="#E2E8F0">data,</tspan>
+        </text>
+        <text x="936" y="140" fill="#64748B">// PostgreSQL · Flyway</text>
+
+        <text x="816" y="162">
+          <tspan fill="#93C5FD">String </tspan>
+          <tspan fill="#E2E8F0">ops,</tspan>
+        </text>
+        <text x="936" y="162" fill="#64748B">// Docker · CI/CD · IaC</text>
+
+        <text x="816" y="184">
+          <tspan fill="#93C5FD">String </tspan>
+          <tspan fill="#E2E8F0">ai</tspan>
+        </text>
+        <text x="936" y="184" fill="#64748B">// RAG · Ollama</text>
+
+        <text x="800" y="206" fill="#CBD5E1">) {}</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp border for both light and dark modes -->
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="15.5" fill="none" stroke="#24324A" stroke-width="1.5"/>
+</svg>
