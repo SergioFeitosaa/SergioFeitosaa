@@ -20,9 +20,14 @@
 
 ## About Me
 
-I am a **Java Backend Developer** focused on building reliable, secure, and maintainable **REST APIs** using **Java 21, Spring Boot, and PostgreSQL**.
+I am a **Backend Developer** focused on building reliable, secure, and maintainable **REST APIs** with **Java and Spring Boot**.
 
-Before transitioning into software engineering, I spent years working as a **lawyer at large companies and law firms** — a background that shaped my business mindset, clear stakeholder communication, analytical rigor, and structured problem-solving. Today I bring that same professional maturity to backend development, combining solid Java fundamentals with **DevOps** practices and **applied AI (RAG)**.
+Before moving into software engineering, I spent years working as a **lawyer at large companies and law firms** — a background that shaped my business mindset, clear stakeholder communication, and analytical rigor when dealing with complex rules and traceability.
+
+**Where I focus my work today:**
+- **Java Backend Engineering:** layered architecture, DTO pattern, centralized exception handling, security with Spring Security/JWT, schema migrations with Flyway, and API contracts documented with OpenAPI/Swagger.
+- **Applied AI for Backend:** hands-on exploration of LLM integrations, **RAG** architectures (document Q&A with source citations), embeddings, and local models via **Ollama**, focusing on provider decoupling (`AiProvider`) and reliable outputs.
+- **Quality & DevOps:** Docker containerization and hardening, automated CI/CD checks with GitHub Actions, and Infrastructure as Code fundamentals with Terraform.
 
 ---
 
@@ -30,7 +35,7 @@ Before transitioning into software engineering, I spent years working as a **law
 
 | Project | Problem Solved | Stack & Highlights |
 | :--- | :--- | :--- |
-| **[MentorIA](https://github.com/SergioFeitosaa/mentor-ia)** | AI study tutor that answers questions over your own notes using **local RAG** with source citations, plus flashcards, quizzes, and a Socratic mode. | `Java 21` `Spring Boot` `RAG` `Ollama` `Maven` |
+| **[MentorIA](https://github.com/SergioFeitosaa/mentor-ia)** | *In progress* — AI study tutor designed with an `AiProvider` abstraction and **local RAG** to answer questions over your own notes with source citations, flashcards, quizzes, and a Socratic mode. | `Java 21` `Spring Boot` `RAG` `Ollama` `Maven` |
 | **[Commerce Management API](https://github.com/SergioFeitosaa/commerce-management-api)** | Production-inspired REST API for customer and product management following layered architecture, DTO pattern, global exception handling, and interactive API docs. | `Java 21` `Spring Boot` `PostgreSQL` `JPA` `Flyway` `OpenAPI / Swagger` |
 | **[SupportFlow](https://github.com/SergioFeitosaa/supportflow)** | Web-based support ticket management system featuring user registration, stateless authentication, per-user access control, and relational persistence. | `Java 21` `Spring Boot` `PostgreSQL` `JWT` `Flyway` |
 | **[Habit Tracker](https://github.com/SergioFeitosaa/habit-tracker)** | Full-stack daily habit tracking application with per-user data isolation and a CI pipeline validating backend, frontend, and end-to-end browser flows. | `Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `React` `TypeScript` |
@@ -49,14 +54,6 @@ Before transitioning into software engineering, I spent years working as a **law
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 | **DevOps & Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) |
 | **Complementary** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![RAG & Ollama](https://img.shields.io/badge/AI_·_RAG_%26_Ollama-1E293B?style=flat-square) |
-
----
-
-## Engineering Practices
-
-- **Architecture & API Contracts:** layered architecture, DTO pattern, centralized exception handling, and interactive API documentation with OpenAPI/Swagger.
-- **Data & Security:** relational modeling in PostgreSQL/MySQL, versioned schema migrations with Flyway, Spring Security, and stateless JWT authentication.
-- **Automation & Delivery:** clean Git workflows, Docker containerization and hardening, automated CI/CD checks with GitHub Actions, and Terraform IaC fundamentals.
 
 ---
 
