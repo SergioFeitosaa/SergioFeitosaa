@@ -16,7 +16,7 @@ O aceite depende de três coisas ao mesmo tempo: a tela funciona, o texto está 
 
 | Peça | Para quem | O que resolve |
 | --- | --- | --- |
-| **Dossiê de Documentação da Entrega 1** | Coordenação e docência | Contrato de aceite: problemática, objetivo, escopo, requisitos, critérios, evidências e pendências |
+| **Dossiê de Documentação da Entrega 1** | Coordenação e docência | Contrato de aceite: apresentação da documentação, problemática, objetivo, escopo, requisitos, critérios, evidências e pendências |
 | **Anexos Operacionais da Entrega 1** | Squad e coordenação | Instrumento de verificação: 49 critérios por tela, padrão de evidência, roteiro de demonstração e mensagem de alinhamento |
 
 ## Documentos publicados
@@ -30,6 +30,7 @@ Os arquivos `.md` desta pasta são a fonte dos documentos acima:
 
 - `dossie-entrega-1.md`
 - `anexos-operacionais-entrega-1.md`
+- `apresentacao-documento.md` — texto de abertura do documento (versão completa, versão curta para o template, correção do parágrafo do template e notas de condução)
 
 As tabelas aparecem como linhas iniciadas por `|` no markdown; na publicação elas viram tabelas reais do Google Docs.
 

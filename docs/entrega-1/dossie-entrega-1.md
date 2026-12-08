@@ -12,22 +12,44 @@ Aprovação: Prof. Dr. Pedro Paulo Procópio de Oliveira (coordenação) e docê
 Próxima revisão: [DATA DA PRÓXIMA REUNIÃO].
 Fontes: Especificação de Requisitos v1.1 (18/11/2026), Escopo do Projeto v1.0 (18/11/2026), diagnóstico de campo (11/11/2026) e devolutiva da Secretaria (04/12/2026).
 
-# 2. Sumário executivo
-Esta é a documentação de referência da Entrega 1 do projeto Agenda Saúde Digital Tacaratu. Ela registra o problema que o produto resolve, o objetivo da entrega, os requisitos que as três telas precisam cumprir, os critérios com que cada item será aceito e o padrão de evidência que comprova a execução.
-A Entrega 1 não é um conjunto de telas soltas: é a primeira versão navegável do produto, com login de usuários cadastrados, página inicial pública com destaque para a campanha de hipertensão e diabetes e página de campanha com a programação do mês. O aceite depende de três coisas ao mesmo tempo: a tela funciona, o texto está revisado e a evidência está registrada.
-O documento também existe para corrigir uma lacuna apontada na reunião de 04/12: a orientação de trabalho chegou sem dizer qual artefato entregar, com que critério e em que formato. Este dossiê e seus anexos preenchem esse espaço e passam a ser o contrato de aceite da entrega.
+# 2. Apresentação da documentação oficial
+Esta é a documentação oficial da Entrega 1 do projeto Agenda Saúde Digital Tacaratu. Ela reúne, em um só lugar, o problema que o projeto resolve, o objetivo da entrega, os requisitos que as telas precisam cumprir, os critérios com que cada item será aceito e as evidências que comprovam a execução. Tudo o que está aqui pode ser conferido por outra pessoa: na tela, no registro de teste ou no documento anexado.
 
-## O que este documento é
-- O contrato de aceite da Entrega 1: o que se entrega, com que critério e como se comprova.
-- O registro do problema, do objetivo e dos requisitos que justificam cada tela.
-- O instrumento de verificação usado na reunião com a coordenação: todo item é conferível na tela.
-- Um documento vivo: muda com versão, responsável e registro de aprovação.
+## 2.1 Por que ela existe
+- Registrar a decisão: o que entrou no escopo, o que ficou para depois e por quê. Decisão que não está escrita volta como discussão na reunião seguinte.
+- Dar base ao aceite: o critério é escrito antes da construção, para que o aceite não dependa da opinião de quem olha a tela primeiro.
+- Garantir continuidade: em seis meses a equipe muda, e quem chegar depois precisa entender o projeto sem depender de quem saiu.
 
-## O que este documento não é
+## 2.2 Para quem ela é escrita
+- Coordenação e docência: aprovam escopo, critério e prazo, e usam o documento como base do aceite.
+- Squad Documentação: mantém o documento, revisa os textos e organiza as evidências.
+- Squads Front e Back: executam a partir daqui; cada requisito tem tela, critério e prova.
+- Secretaria Municipal de Saúde: valida o conteúdo que aparece como oficial.
+- Quem assume o projeto depois: lê esta documentação antes de escrever a primeira linha.
+
+## 2.3 O que ela não é
 - Não substitui a Especificação de Requisitos v1.1, que continua sendo a fonte de escopo do projeto.
-- Não define stack, arquitetura ou decisão técnica: isso é do Squad Back.
-- Não valida conteúdo de saúde: essa validação é da Secretaria Municipal de Saúde.
-- Não é peça de marketing: não apresenta resultado antes de haver evidência.
+- Não decide tecnologia: stack, arquitetura e modelo de dados são do Squad Back.
+- Não valida conteúdo de saúde: essa validação é da Secretaria.
+- Não é peça de divulgação: não anuncia resultado antes de existir evidência.
+- Não é relatório de atividades: registra entrega e prova, não esforço.
+
+## 2.4 A dimensão de inovação que esta documentação registra
+Este projeto não inova por usar tecnologia nova. Inova por mudar o acesso e o processo, e é isso que a documentação precisa deixar visível.
+- Acesso: informação oficial de saúde em linguagem simples, disponível sem login, em celular e em computador, com as quatro ações essenciais funcionando mesmo sem rede.
+- Processo: cada conteúdo publicado tem responsável e data, e publicação sem aprovador nomeado é bloqueada pela própria regra do sistema.
+- Curadoria: o que o cidadão lê passa por revisão de texto e validação da Secretaria, com registro de quem validou e quando.
+
+Inovação, aqui, é a informação chegar inteira e verificável a quem precisa dela, e continuar chegando depois que a equipe do projeto sair.
+
+## 2.5 Como ler este documento
+- Quem decide: seções 3 a 6, com contexto, objetivo, escopo e requisitos, e as decisões pedidas na seção 13.
+- Quem executa: seções 6 a 9, com requisitos, critérios de aceite, revisão de textos e evidências.
+- Quem verifica: Anexos Operacionais, com os critérios por tela, o roteiro de demonstração e o índice de evidências.
+
+## 2.6 Como ela se mantém
+Este é um documento vivo. Toda versão tem número, data, autor e registro de aprovação. A fonte fica versionada em repositório e o documento publicado é cópia dela: mudança fora desse fluxo não vale. A versão vigente é sempre a que tem o registro de aprovação preenchido.
+Regra que vale para todo o documento: o que não está escrito, com critério e evidência, não aconteceu.
 
 # 3. Problemática
 ## 3.1 O território e a ausência
